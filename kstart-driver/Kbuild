@@ -1,0 +1,2 @@
+obj-m := kstart_driver.o
+kstart_driver-y := main.o
