@@ -1,0 +1,27 @@
+mainmenu "KStart Configuration"
+
+menu "General configuration"
+
+config DEBUG
+    bool "Enable debugging"
+    default n
+    help
+        Enable additional debugging information.
+
+config STATIC_LINKING
+    bool "Enable static linking"
+    default y
+
+config LOGGING
+    bool "Enable logging"
+    default y
+
+config DRIVER_PATH
+    string "Kernel driver path"
+    default "/proc/kstart"
+
+config INIT_NAME
+    string "Init process name"
+    default "KStart"
+
+endmenu`
